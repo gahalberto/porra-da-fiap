@@ -1,0 +1,16 @@
+{
+  "message": {
+    "token": "cDx2yEoIQdmwVd6yhbMep9:APA91bEPOW8KUYmxIhvgfPSeV7vh4EAH8t5UHSrxvcc8dxvBJWTmT6LGGJ4G0yFoYqsXsZ40dA6lNqYK7AZhEaPMyTMIXuIkxVDLY8vldhnIr-Y6hG182Ho",
+    "data": {
+      "conversaId": "conv1",
+      "template": "{\"type\":\"campaign\",\"title\":\"Black Friday VIP\",\"body\":\"Só hoje: 30% OFF nos planos anuais!\",\"image\":\"https://picsum.photos/800/400\",\"actions\":[{\"type\":\"deeplink\",\"label\":\"Ver ofertas\",\"url\":\"wtc://ofertas\"},{\"type\":\"link\",\"label\":\"Site\",\"url\":\"https://wtc.com/bf\"}]}"
+    },
+    "android": {
+      "priority": "HIGH",
+      "notification": {
+        "title": "Black Friday VIP",
+        "body": "Só hoje: 30% OFF nos planos anuais!"
+      }
+    }
+  }
+}

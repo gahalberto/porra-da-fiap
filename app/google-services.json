@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1031555762737",
+    "project_id": "fiap-app-de14a",
+    "storage_bucket": "fiap-app-de14a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1031555762737:android:4148c23417d3e2428ba310",
+        "android_client_info": {
+          "package_name": "com.wtc.sprint1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkHqX2b6_C6oQ2Xpbl2mcbBr9hXHRPyGc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
